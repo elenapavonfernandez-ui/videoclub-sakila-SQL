@@ -1,42 +1,42 @@
-# 🎬 Análisis SQL — Base de datos Sakila (Videoclub)
+# 🎬 SQL Analysis: Sakila Database (Video Rental Store)
 
-## Descripción
-Proyecto de análisis de datos sobre la base de datos **Sakila**, que simula el funcionamiento de una tienda de alquiler de películas. El objetivo es extraer, analizar y relacionar información mediante consultas SQL de distinta complejidad.
+## Overview
+Data analysis project on the **Sakila** database, which models the operations of a film rental store. The goal is to extract, analyze and relate information through SQL queries of increasing complexity.
 
-## Tecnologías
+## Tech stack
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-## Estructura del repositorio
+## Repository structure
 ```
 videoclub-sakila-SQL/
 │
 ├── README.md
-├── sakila_queries.sql   # Consultas SQL del proyecto
+├── sakila_queries.sql   # Project SQL queries
 └── img/
-    ├── diagrama_sakila.png    # Diagrama de la base de datos
-    └── ejemplo_query.png      # Ejemplo de consulta y resultado
+    ├── diagrama_sakila.png    # Database diagram
+    └── ejemplo_query.png      # Sample query and result
 ```
 
-## Sobre la base de datos
-Sakila contiene información estructurada sobre un videoclub, con tablas como:
-- `film` — títulos, duración, año de lanzamiento
-- `actor` — datos de actores
-- `customer` — información de clientes
-- `rental` — registros de alquileres
+## About the database
+Sakila holds structured data about a video rental store, with tables such as:
+- `film`: titles, length, release year
+- `actor`: actor data
+- `customer`: customer information
+- `rental`: rental records
 
-![Diagrama Sakila](img/diagrama_sakila.png)
+![Sakila diagram](img/diagrama_sakila.png)
 
-## Consultas incluidas
-El archivo `sakila_queries.sql` cubre:
-- Filtrado y selección con `WHERE`, `DISTINCT`
-- Joins entre múltiples tablas
-- Subconsultas
-- Funciones de agregación (`COUNT`, `AVG`, `SUM`)
-- Ordenación y agrupación (`ORDER BY`, `GROUP BY`)
-- Funciones de fecha (`DATEDIFF`)
+## Queries included
+`sakila_queries.sql` covers:
+- Filtering and selection with `WHERE` and `DISTINCT`
+- Multi-table joins
+- Subqueries
+- Aggregate functions (`COUNT`, `AVG`, `SUM`)
+- Sorting and grouping (`ORDER BY`, `GROUP BY`)
+- Date functions (`DATEDIFF`)
 
-![Ejemplo de consulta](img/ejemplo_query.png)
+![Sample query](img/ejemplo_query.png)
 
-## Autora
-**Elena Pavón Fernández**  
-Proyecto de evaluación — Módulo 2, Adalab Data Analytics Bootcamp
+## Author
+**Elena Pavón Fernández**
+Assessment project, Module 2 · Adalab Data Analytics Bootcamp
